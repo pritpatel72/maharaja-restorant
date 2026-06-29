@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Maharaja Restaurant | Pure Veg Delights in Valsad</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#fed65b",
+                        "surface": "#fff8f6",
+                        "surface-dim": "#f8d1cb",
+                        "on-secondary-fixed-variant": "#574500",
+                        "on-background": "#2b1613",
+                        "secondary": "#735c00",
+                        "secondary-fixed": "#ffe088",
+                        "tertiary-fixed-dim": "#ccc6b6",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#af2b3e",
+                        "inverse-primary": "#ffb3b5",
+                        "on-primary-fixed": "#40000b",
+                        "on-tertiary-fixed-variant": "#4a473b",
+                        "tertiary-container": "#403d31",
+                        "surface-container-low": "#fff0ee",
+                        "outline-variant": "#e0bfbf",
+                        "background": "#fff8f6",
+                        "on-tertiary-container": "#ada898",
+                        "surface-variant": "#ffdad4",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#2a271d",
+                        "on-surface": "#2b1613",
+                        "on-primary-container": "#ff828a",
+                        "on-secondary-fixed": "#241a00",
+                        "inverse-on-surface": "#ffedea",
+                        "secondary-fixed-dim": "#e9c349",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#1e1c12",
+                        "on-secondary-container": "#745c00",
+                        "inverse-surface": "#422a26",
+                        "on-primary-fixed-variant": "#8e0f28",
+                        "primary": "#570013",
+                        "on-surface-variant": "#584141",
+                        "outline": "#8c7071",
+                        "primary-fixed-dim": "#ffb3b5",
+                        "surface-container-highest": "#ffdad4",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#800020",
+                        "primary-fixed": "#ffdada",
+                        "surface-container-high": "#ffe2dd",
+                        "tertiary-fixed": "#e9e2d2",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#ffe9e5",
+                        "surface-bright": "#fff8f6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-padding-mobile": "24px",
+                        "container-padding-desktop": "80px",
+                        "gutter": "24px",
+                        "section-gap": "64px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Playfair Display"],
+                        "body-md": ["Work Sans"],
+                        "headline-sm": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "body-lg": ["Work Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "label-md": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .ornament-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+        .ornament-divider::before, .ornament-divider::after {
+            content: "";
+            height: 1px;
+            background: #D4AF37;
+            flex-grow: 1;
+            max-width: 100px;
+        }
+        .premium-shadow {
+            box-shadow: 0 20px 50px -12px rgba(87, 0, 19, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed-dim">
+<!-- Navigation Bar -->
+<header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant/30 shadow-sm">
+<nav class="max-w-[1200px] mx-auto flex justify-between items-center px-6 md:px-container-padding-desktop py-4">
+<div class="font-display-lg text-2xl md:text-display-lg text-primary tracking-tight">Maharaja</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-md" href="#">Menu</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md" href="#about">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md" href="#why-us">Why Choose Us</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md" href="#gallery">Gallery</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md" href="#contact">Contact</a>
+</div>
+<button class="bg-primary-container text-white px-6 py-2.5 rounded-full font-label-md hover:opacity-90 active:scale-95 transition-all">
+                Order Now
+            </button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-20">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center bg-no-repeat" data-alt="A cinematic, top-down shot of a grand Indian thali spread on a dark wooden table, featuring various bowls of curries, dal, basmati rice, and fresh naan. The lighting is warm and directional, creating dramatic shadows and highlighting the vibrant reds and golds of the food. The overall mood is luxurious and inviting, reflecting a high-end vegetarian dining experience with a deep maroon and golden color palette." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCYoRitruu_B6iys5M0VNAN6SSoIyNnf3gS5x8mXU5JJeH6CO56FVsS7QuDP6Z1EZSinlDMpMI8zf3CXl9vdngZcWhWkRBxjtbU9NvY3a3C1EfzTHghLLdrY2nT8A-yQ7J19Xxlx-Vg77HNbMlF2zOFZ0wnVZ4FxenrHMRpcdpaS3CTepXKt16gEMtrwBCpJyugAav2_R7NAswUCGP5Lj9ihKMmHP7lFdNqc22L3lkeboG2QKedS4KOv12pj1xd_AUa4EX21fL7PZM')"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-[1200px] mx-auto px-6 md:px-container-padding-desktop w-full">
+<div class="max-w-2xl text-white">
+<span class="inline-block py-1 px-3 border border-secondary-fixed text-secondary-fixed font-label-md mb-6 tracking-widest uppercase">Traditional Taste</span>
+<h1 class="font-display-lg text-4xl md:text-display-lg mb-6 leading-tight">Pure Veg Delights in Valsad</h1>
+<p class="font-body-lg text-white/90 mb-10 max-w-lg">Experience the grandeur of authentic Indian flavors crafted with royal tradition and modern finesse. Every bite is a journey through India's rich culinary heritage.</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-primary text-white px-8 py-4 rounded-lg font-label-md flex items-center justify-center gap-2 hover:bg-primary-container transition-colors shadow-xl">
+<span class="material-symbols-outlined">shopping_bag</span>
+                            Order Now
+                        </button>
+<button class="bg-transparent border-2 border-white/30 text-white px-8 py-4 rounded-lg font-label-md backdrop-blur-sm hover:bg-white/10 transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">call</span>
+                            Call Us
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- About Us Section -->
+<section class="py-section-gap bg-surface" id="about">
+<div class="max-w-[1200px] mx-auto px-6 md:px-container-padding-desktop">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden border border-secondary/20 premium-shadow">
+<img class="w-full h-full object-cover" data-alt="A warm, atmospheric shot of a traditional Indian restaurant interior. Soft golden lighting illuminates hand-carved wooden furniture and rich maroon fabrics. In the foreground, a beautifully presented traditional copper vessel sits on a white linen tablecloth. The background shows a hint of a clean, hygienic kitchen with chefs in white coats, evoking a sense of royal hospitality and home-cooked heritage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDp8yzL15EavR3LUKW2WKoKMMZ15ldjTWmPbIt0L_kfzN-etGGKehDuolUBGrtudBzGyIC3zs14w5bLj_VhM6bZzfqwZXKuPqcm9UvbRPFjtYPqfEim0VW6_0rfegKQpKBsHeJyJZs-ClkjxxvHJw8_CvBH78Ip2MA03H6i8imz-uviTW99d73rN94Vkd3as8p-I9fC-3_Yubq7ct3KOnMLuxfLVSYUj6Lo3TND2iwN88JuF7odMPqKwzvIZHZhJgp7BL-1nRNmvQ"/>
+</div>
+<div class="absolute -bottom-8 -right-8 bg-primary-container p-8 rounded-xl hidden lg:block text-white">
+<p class="font-display-lg text-4xl mb-0">20+</p>
+<p class="font-label-md opacity-80 uppercase tracking-tighter">Years of Legacy</p>
+</div>
+</div>
+<div>
+<div class="ornament-divider justify-start mb-4">
+<span class="material-symbols-outlined text-secondary text-lg">star</span>
+</div>
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-md mb-6 text-primary">Royal Hospitality &amp; Home-Cooked Taste</h2>
+<div class="space-y-6 text-on-surface-variant font-body-lg">
+<p>At Maharaja Restaurant, we believe that food is not just sustenance; it is an experience rooted in tradition. Our journey began with a simple mission: to bring the authentic "Ghar ka Swad" to the heart of Valsad.</p>
+<p>Every spice is hand-picked, every recipe is time-honored, and every guest is treated like royalty. We take pride in our hygienic open-kitchen policy and our commitment to using only the freshest seasonal ingredients.</p>
+</div>
+<div class="mt-8 grid grid-cols-2 gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-md text-primary">Authentic Recipes</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-md text-primary">Fresh Ingredients</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Categories Bento Grid -->
+<section class="py-section-gap bg-surface-container-low">
+<div class="max-w-[1200px] mx-auto px-6 md:px-container-padding-desktop">
+<div class="text-center mb-16">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-4">Popular Menu Categories</h2>
+<p class="text-on-surface-variant font-body-md">Discover our curated selection of vegetarian delicacies from across the borders.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Chinese Card -->
+<div class="md:col-span-2 group relative h-[350px] overflow-hidden rounded-2xl border border-secondary/10 premium-shadow cursor-pointer">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A sizzling plate of authentic Indo-Chinese Bhel and Triple Rice, garnished with fresh spring onions. The food is vibrant with deep reds and oranges, steam rising from the dish. Presented in a modern white ceramic bowl on a dark background, reflecting the premium quality of Maharaja Restaurant's fusion menu." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwT-C_ulmKuRIa55s2QHniIS5ylvh7MjoeLKccUuJ2KGuaU-A-rKqyk22Pe5u7LofSBwCdtyLW_3HY8KKiKZrscrrQ9BBLuUhjkHiAX_BUDVwIg2XQc9gt-RA8pVb5WvNyO6P30OJI1QbSU8mm1g_zJdD6K06Cx7k7lD9wN0AnG0QcgZ5Tankfqj2v2lFboWv8qCyn38J6igGO3js7lYrQ9HZhzcUGplMY4YG2TQhDNUg1pjYPiKDhc6I6B4bCtjFVJBZVnfY1zrg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<h3 class="text-white font-headline-sm mb-2">Chinese Fusion</h3>
+<p class="text-white/80 font-body-md mb-4">Popular: Chinese Bhel, Triple Rice</p>
+<span class="text-secondary-fixed font-label-md flex items-center gap-2">View Category <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+</div>
+</div>
+<!-- Punjabi Card -->
+<div class="md:col-span-2 group relative h-[350px] overflow-hidden rounded-2xl border border-secondary/10 premium-shadow cursor-pointer">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A rich and creamy Paneer Angara served in a traditional copper handi. The dish is topped with a swirl of fresh cream and a sprig of coriander, surrounded by soft butter naan. The lighting is warm, emphasizing the thick, spicy gravy and high-quality ingredients." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhE6NgcK-Cfath9GKiscyUT9FwVbU-HIeRqYHzcxNNuI5DNKf7LzLpHS33zWc3ts4MI1mZSiBgn4bfjfl_-WQ2MOw5Rlw8rXY28qmXyNSpq6mHc_2eaQeXKC3n9eqVGhhP4C3toOQoL4CkMqr3rwccFY3d7qHHCKn6-OHEdV_KQurco7PI55niuk2HgzOVp6fYuBZ7780OmpfW_H78MNfVxcbAm-HwRRMrFbMcBbineu0q3D_K002ZYVcJ_fWPKnrEQZlY8gfaow4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<h3 class="text-white font-headline-sm mb-2">Punjabi Specialties</h3>
+<p class="text-white/80 font-body-md mb-4">Popular: Paneer Angara, Dal Makhani</p>
+<span class="text-secondary-fixed font-label-md flex items-center gap-2">View Category <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+</div>
+</div>
+<!-- South Indian -->
+<div class="md:col-span-1 group relative h-[400px] overflow-hidden rounded-2xl border border-secondary/10 premium-shadow cursor-pointer">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A crisp, golden Masala Dosa served on a fresh green banana leaf with bowls of coconut chutney and steaming sambar. The setting is clean and bright, showcasing the hygienic and fresh preparation style of the restaurant." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCL-YWoHz1w2Y77xLxohFVfYPquCKRR7CLHIEIVyA0BMZDp_VOYyKoPDjNQG70-3syk6sXwg8bDnkvar8_jA-QvDGwgHstlkFUQ9wF_DXrhoWv1d_nJGOfs3T-XMd6c8nkAG84598FLXJAFqZsL0tUcQ44XP6VZkd6ZEBdoE5TsFNLqVoz4llfefy6a0UEzLY69rG6kDYntXmR4dRcO4Z-_M1I7mX0kRVkskdVeGJxeEuK3IGp4Oek4910DeMxJzFyUOrC8FX-yxX4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-white font-headline-sm mb-1 text-lg">South Indian</h3>
+<span class="text-secondary-fixed font-label-md text-xs">Morning Classics</span>
+</div>
+</div>
+<!-- Thali -->
+<div class="md:col-span-3 group relative h-[400px] overflow-hidden rounded-2xl border border-secondary/10 premium-shadow cursor-pointer">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A majestic Maharaja Special Thali with an array of over 10 different bowls featuring curries, sweets, pickles, and snacks. A pile of hot phulkas and a glass of refreshing buttermilk complete the royal meal. The lighting is bright and appetizing, highlighting the large portions and variety." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeeKoCnSZiSV3ywf-Mj9eLLZLo736qvwTojbfxPgrIBHLKRM3p56Jci58aheWDGvpDN_DQHOpykEHoMlrO_92UCOt6QqQZU-FU-Tm56-gBYgsvrJ8KBSLp0wm74EE17476qSiXdNxCr-sc1Th3SkezvAITidi9ijBUz3t6OEL4t2-7sI1ybBMrOC8JMdnOic_4t_WEYA3M90pzM1Im55ahMV9knLxT1LTtucVUZ9AXCD0Hy5O0eU1iJDTLWmXKjwTGJDluuxBFYrI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<h3 class="text-white font-headline-sm mb-2">The Maharaja Thalis</h3>
+<p class="text-white/80 font-body-md mb-4">A complete royal meal experience with over 12 items.</p>
+<span class="text-secondary-fixed font-label-md flex items-center gap-2">Order Thali <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-section-gap bg-surface overflow-hidden relative" id="why-us">
+<div class="max-w-[1200px] mx-auto px-6 md:px-container-padding-desktop">
+<div class="grid md:grid-cols-4 gap-8">
+<div class="text-center p-8 rounded-2xl bg-white border border-secondary/10 hover:border-secondary transition-colors premium-shadow group">
+<div class="w-16 h-16 bg-primary/5 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-secondary group-hover:text-white transition-colors" style="font-size: 32px;">star</span>
+</div>
+<h4 class="font-headline-sm text-primary mb-2">4.7-Star Rating</h4>
+<p class="text-on-surface-variant text-sm">Trusted by thousands of satisfied diners in Valsad.</p>
+</div>
+<div class="text-center p-8 rounded-2xl bg-white border border-secondary/10 hover:border-secondary transition-colors premium-shadow group">
+<div class="w-16 h-16 bg-primary/5 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-secondary group-hover:text-white transition-colors" style="font-size: 32px;">payments</span>
+</div>
+<h4 class="font-headline-sm text-primary mb-2">Affordable Pricing</h4>
+<p class="text-on-surface-variant text-sm">Premium taste at prices that won't break your bank.</p>
+</div>
+<div class="text-center p-8 rounded-2xl bg-white border border-secondary/10 hover:border-secondary transition-colors premium-shadow group">
+<div class="w-16 h-16 bg-primary/5 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-secondary group-hover:text-white transition-colors" style="font-size: 32px;">restaurant</span>
+</div>
+<h4 class="font-headline-sm text-primary mb-2">Large Portions</h4>
+<p class="text-on-surface-variant text-sm">Generous servings meant for sharing with loved ones.</p>
+</div>
+<div class="text-center p-8 rounded-2xl bg-white border border-secondary/10 hover:border-secondary transition-colors premium-shadow group">
+<div class="w-16 h-16 bg-primary/5 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-secondary group-hover:text-white transition-colors" style="font-size: 32px;">sanitizer</span>
+</div>
+<h4 class="font-headline-sm text-primary mb-2">Hygienic Kitchen</h4>
+<p class="text-on-surface-variant text-sm">Strict sanitization and fresh ingredients guarantee safety.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-section-gap bg-tertiary">
+<div class="max-w-[1200px] mx-auto px-6 md:px-container-padding-desktop">
+<div class="text-center mb-16">
+<span class="material-symbols-outlined text-secondary-fixed mb-4" style="font-size: 48px;">format_quote</span>
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-md text-white mb-4">Guest Experiences</h2>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Testimonial 1 -->
+<div class="bg-white/5 backdrop-blur-md p-8 rounded-2xl border border-white/10 hover:border-secondary-fixed/50 transition-colors">
+<div class="flex gap-1 mb-4 text-secondary-fixed">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-white/90 font-body-lg italic mb-6">"The Paneer Angara is out of this world! Truly authentic Punjabi taste right here in Valsad. The staff made us feel like royalty."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed/20 flex items-center justify-center text-secondary-fixed font-bold">AJ</div>
+<div>
+<p class="text-white font-label-md">Ankit Jadav</p>
+<p class="text-white/50 text-xs uppercase tracking-widest">Local Guide</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-white/5 backdrop-blur-md p-8 rounded-2xl border border-white/10 hover:border-secondary-fixed/50 transition-colors">
+<div class="flex gap-1 mb-4 text-secondary-fixed">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-white/90 font-body-lg italic mb-6">"Best place for family dinners. Large portions and very affordable. Their Maharaja Thali is a must-try for anyone visiting."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed/20 flex items-center justify-center text-secondary-fixed font-bold">SP</div>
+<div>
+<p class="text-white font-label-md">Sneha Patel</p>
+<p class="text-white/50 text-xs uppercase tracking-widest">Loyal Customer</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-white/5 backdrop-blur-md p-8 rounded-2xl border border-white/10 hover:border-secondary-fixed/50 transition-colors">
+<div class="flex gap-1 mb-4 text-secondary-fixed">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<p class="text-white/90 font-body-lg italic mb-6">"Hygiene is top-notch. I've been coming here for 5 years and the taste hasn't changed. Truly the home-cooked feel I look for."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed/20 flex items-center justify-center text-secondary-fixed font-bold">RM</div>
+<div>
+<p class="text-white font-label-md">Rajesh Mehta</p>
+<p class="text-white/50 text-xs uppercase tracking-widest">Food Enthusiast</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-section-gap bg-surface" id="gallery">
+<div class="max-w-[1200px] mx-auto px-6 md:px-container-padding-desktop">
+<div class="text-center mb-16">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary">Visual Journey</h2>
+<p class="text-on-surface-variant font-body-md mt-4">A glimpse into our kitchen and dining hall.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="aspect-square overflow-hidden rounded-xl border border-secondary/10 group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A close-up shot of steam rising from a bowl of hot Triple Rice, with vibrant colors of vegetables and spices. The lighting is moody and focused." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5TAHNwXVlq4LEgTgJII5TgUXiO1-gZoHoILT9PB74yqziEPWysd-vu6en3WLSRtarz8-FyLdx8vnmmQ_4q4lPrfl6U8M9TfRA39p8cG1LK_9W-aFEEfVyyYlI766qaoZUL8dCrtH0oWoJjH1wb3fyxiAHEa-zXttzxQwVedR6B6yLDQPKQnv1VR1NPflLLgdaBK7B9g7hmRp8-YHD5iO5OzisTyfa7jf7ni3l_84pH52tm2Ca1Bj_R0hk-Dlzi0s6Cx2ge6jRGho"/>
+</div>
+<div class="aspect-square overflow-hidden rounded-xl border border-secondary/10 group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="The elegant interior of Maharaja Restaurant with warm ambient lighting, heritage-inspired wall art, and comfortable seating arrangements prepared for a family dinner." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8MO1BhdyioqKFmIpwCrJPVVd7CT8ElyKJrmntb-07mO-WdBYpcwOAxRlJpbZqxssLNUCpzLv_lYbhyEibEbdvAyyoCVgJp1Ye0WQxCzUW52-5wVJhYkhiLXLMw1_9pRwtRathwyU3guKZ7AC5_1aQF45IoLcf9K-T51nLLkCgWI41iU5ADvYGR1MIHZUQXqFg3X_HFQfJpNsvOviq3rNbAnLzzvBR3B5_E1gJeeb3kqbCIC0vkEqBmcrr80X2Kt-q6xD8Kfutkv4"/>
+</div>
+<div class="aspect-square overflow-hidden rounded-xl border border-secondary/10 group md:row-span-2 md:aspect-auto">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A chef carefully garnishing a large Maharaja Thali with fresh coriander. The kitchen is visible in the background, spotless and modern, emphasizing hygiene." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCz1qj1aSAe15kO04x3lkNRR2ks2Q07A9Yp1T5RIhQ1WCpwA_zmXvyrDC2iu9tqJ2xtcgqm3Ij4Rf0PXaIiaKWRfZY2xyvz4zSqvEMvdZICCvc54TEn_WHy1VEv9N-ejNK8lIyFKG0w4PVAkgzvpn-TFIPtr7FaKgPEIYn_RaT199rL0xgg8IeRE3KgOejN0N7l6jjUTXyu6pLFFLcWAQ37l_stkH8WVVesjDUusiYPli63RUJB6YoixTeZf8RzFcI3h-C9hz0fLpU"/>
+</div>
+<div class="aspect-square overflow-hidden rounded-xl border border-secondary/10 group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A variety of South Indian breakfast items including Idli, Vada, and Dosa served with colorful chutneys on a clean table." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGTkfI6aiaTP1EzuxRDolu9PcQ223P_eS2BmRc3F58NuhU6kBvOCN1-asepEWyPpkQOGtg4PI735A71dpVFWEVsntgmM8TZDNolesH31ztoB2_l7F4iT8bJ5rfBlfwm21yywH6Mt28LG4AMVhtrVt9VFcnTsmrogriPwCzaW77UJ5gfWM38cxdROuZ3Lj6s9PZSFDlJIXLhq24gnuXXZ0jeCvWYzJu0fuNLgybNizW2-z_3exLJgq2NTEUynBWC_xm2AaUuoh-I9k"/>
+</div>
+<div class="aspect-square overflow-hidden rounded-xl border border-secondary/10 group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A close-up of Paneer pieces being cooked in a spicy tomato-based gravy, with sparks of spices and herbs visible in the air." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-N2sSCCfynYsKKsTHSczni4AtyRkDWEqp_16awKE6rE9qB9upTXqZWVt2SBDUMHeN845d61gypm7v5hCfvHCXYTrbR9ZISCSVuyiB8Jl3u6NZ9lcL2k1l8-6jjLDhTXyex3wItFX_svIwpMKW-aUU8ndqXJTH6gvv5OHmYtyCerNH5T0Gzmpr1SIMrNpKzaNL1S2oQWL6iFe7T-pZQFXR3wtDAd5wbzhfZrUApNDAb6Za_d2HGZA3t8MsXTWODoYQFjFhGCrFOas"/>
+</div>
+<div class="aspect-square overflow-hidden rounded-xl border border-secondary/10 group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Happy customers enjoying a meal together in the well-lit, spacious dining hall of Maharaja Restaurant." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcYpi5TroGT4VbNjl8msoPcU4RUjad4sDmooYeDGxzmRT6fEjRWTsJlba2KDMWNf5Q4CQu2i63_Qy2h4uLN2OyQS-bSq_wrAEfyeUaste7DN-TWzGw-zlS-6monszhrlyns_7yo-szikFcLShIeLOnOOV1YcvEapbh3d-EJXBopH6g5CrWU_1KfKnLhNRFXQQZpknIjzF9Tk4RNXvOazncEXniJd0X0IVJqDY4mOYsl4RJ5Moc8mTWtDkNw8M3wgpsJmAymvTwaB0"/>
+</div>
+<div class="aspect-square overflow-hidden rounded-xl border border-secondary/10 group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Exterior shot of Maharaja Restaurant at night, with warm golden signage and welcoming entrance lights on Station Rd, Valsad." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbqlPgPHy3vyrATVGXzTagwq4aOtJ2_KqG-08r7a07Pc0N3yhDdHBzTzI6I01ZVQx5T0h9sV4P875gD_lNh1WuXjqTrX1aqq9wxY5U7Los8bAOuZCSFG84AtCZ43y5oMWEw9Q-8Eb5iycHGmC0crV9ZJ2p7fuD2VUDAxv8vuTzLHrgw6E5XCDU9QHU-D606F7ftZV8K0bnJsj1JL9jgmCcfOpLA1wQEZg_gHAOgBwyjhWU6QKmFOPIODvsubghs2w4ru6JiWalkDw"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact & Location -->
+<section class="py-section-gap bg-surface-container" id="contact">
+<div class="max-w-[1200px] mx-auto px-6 md:px-container-padding-desktop">
+<div class="bg-white rounded-3xl overflow-hidden premium-shadow grid md:grid-cols-2">
+<div class="p-8 md:p-16">
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-md text-primary mb-8">Visit Us Today</h2>
+<div class="space-y-8">
+<div class="flex gap-6">
+<div class="w-12 h-12 bg-primary/5 rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+</div>
+<div>
+<h4 class="font-label-md text-primary mb-1">Our Location</h4>
+<p class="text-on-surface-variant font-body-md">Station Rd, Near Main Gate, Valsad, Gujarat 396001</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="w-12 h-12 bg-primary/5 rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary">call</span>
+</div>
+<div>
+<h4 class="font-label-md text-primary mb-1">Phone Number</h4>
+<p class="text-on-surface-variant font-body-md">+91 82007 99807</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="w-12 h-12 bg-primary/5 rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary">schedule</span>
+</div>
+<div>
+<h4 class="font-label-md text-primary mb-1">Opening Hours</h4>
+<p class="text-on-surface-variant font-body-md">Monday – Sunday: 6:00 AM – 11:00 PM</p>
+</div>
+</div>
+</div>
+<div class="mt-12 flex gap-4">
+<button class="bg-primary text-white px-8 py-3 rounded-lg font-label-md hover:bg-primary-container transition-all">Get Directions</button>
+<button class="bg-surface border border-outline-variant text-primary px-8 py-3 rounded-lg font-label-md hover:bg-surface-container transition-all">Call Now</button>
+</div>
+</div>
+<div class="relative h-[400px] md:h-full bg-surface-variant">
+<div class="absolute inset-0 grayscale opacity-60 hover:grayscale-0 transition-all duration-700" data-alt="A stylized map showing the prime location of Maharaja Restaurant on Station Road in Valsad, highlighted with a golden royal crown pin." data-location="Station Rd, Valsad, Gujarat" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDunG4NX2_Rwf5CPEXYJHoAH7OwHk4xKzk33zj4XzK7NXviwDBl67LXQYeJLGI5wo-xReEE4vNCzn7VCrE4wFktSy6d7iQ-f3Fr-Ifr_K0mx8oclW6vsA7ldm1aHJCIAWDS13y_ZMih79Tsw1ZVzoTtq_Zq9guImzxG51fI7SFXYfYuhxqo5XL06hSyTRIa6QbZckVRpZcuxPathrDj6R46OuVQqDxfu8tQwrvE0p3X6MB7zlY4I-ZcZyleeq6Y-suc5uidXUsD6PQ')"></div>
+<div class="absolute inset-0 pointer-events-none border-l border-outline-variant/30 hidden md:block"></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-tertiary text-white pt-20 pb-8 border-t border-white/5">
+<div class="max-w-[1200px] mx-auto px-6 md:px-container-padding-desktop">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+<div class="md:col-span-1">
+<div class="font-display-lg text-secondary-fixed text-display-lg-mobile mb-6">Maharaja</div>
+<p class="text-white/60 font-body-md">Redefining the vegetarian dining experience in Valsad through royal tradition and hygiene.</p>
+</div>
+<div>
+<h4 class="font-label-md text-white mb-6 uppercase tracking-widest">Quick Links</h4>
+<ul class="space-y-4 text-white/70">
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Menu Highlights</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Our Story</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Why Choose Us</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Reservations</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-white mb-6 uppercase tracking-widest">Support</h4>
+<ul class="space-y-4 text-white/70">
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Contact Details</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Opening Hours</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Location Info</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Feedback</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-white mb-6 uppercase tracking-widest">Connect</h4>
+<div class="flex gap-4 mb-6">
+<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-secondary-fixed hover:text-tertiary transition-all" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path></svg>
+</a>
+<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-secondary-fixed hover:text-tertiary transition-all" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-secondary-fixed hover:text-tertiary transition-all" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"></path></svg>
+</a>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-white/40 text-sm">
+<p>© 2024 Maharaja Restaurant. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-white transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interactions and effects
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('section').forEach(section => {
+                section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+                observer.observe(section);
+            });
+        });
+    </script>
+</body></html>

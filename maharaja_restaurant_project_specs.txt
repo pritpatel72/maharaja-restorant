@@ -1,0 +1,39 @@
+# Maharaja Restaurant - Website Content & Research
+
+## Basic Information
+- **Name:** Maharaja Restaurant
+- **Rating:** ⭐ 4.7/5 (134 reviews)
+- **Cuisine:** Pure Veg Restaurant
+- **Price Range:** ₹1–200 per person
+- **Location:** Station Rd, beside Bhatia's Mobile, Kapadia Chal, Valsad, Gujarat 396001
+- **Phone:** +91 82007 99807
+- **Hours:** 6:00 AM – 11:00 PM
+
+## Services
+- Dine-in, Kerbside Pickup, No-contact Delivery, Online Ordering
+
+## Brand Positioning & USP
+- **Tagline:** Pure Vegetarian Excellence in Valsad
+- **USPs:** 4.7-star rating, Affordable, Large portions, Hygienic, Home-style cooking, Fast service.
+
+## Popular Dishes
+- Chinese Bhel, Triple Rice, Paneer Angara, Veg Thali.
+
+## About Us
+Maharaja Restaurant brings together authentic vegetarian flavors, affordability, and warm hospitality in the heart of Valsad. We believe great food should feel like home, which is why every dish is prepared with fresh ingredients, traditional recipes, and a commitment to hygiene and quality.
+
+## Website Structure
+1. **Hero:** Large food images, "Pure Veg Delights in Valsad", CTAs.
+2. **About Us:** Our story and commitment to quality.
+3. **Popular Menu:** Categories for Chinese, Punjabi, South Indian, Thalis.
+4. **Why Choose Us:** Highlights of hygiene, pricing, and service.
+5. **Testimonials:** Customer reviews.
+6. **Gallery:** Food and interior.
+7. **Contact/Location:** Map, hours, and ordering links.
+
+## Color Palette
+- **Royal Maroon:** #800020
+- **Gold:** #D4AF37
+- **Cream:** #FFF8E7
+- **Dark Brown:** #3E2723
+- **White:** #FFFFFF
