@@ -436,8 +436,11 @@ export default function Home() {
         )}
       </nav>
 
-      {/* 2. HERO SECTION */}
-      <section id="hero" className="relative pt-24 pb-20 md:py-36 overflow-hidden flex items-center min-h-[90vh] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-neutral-900 via-[#120a09] to-[#0d0706]">
+      <section 
+        id="hero" 
+        className="relative pt-24 pb-20 md:py-36 overflow-hidden flex items-center min-h-[90vh]"
+        style={{ backgroundImage: "radial-gradient(ellipse at top, #171717, #120a09, #0d0706)" }}
+      >
         {/* Subtle grid lines background overlay */}
         <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:40px_40px] pointer-events-none" />
 
